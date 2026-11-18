@@ -6,7 +6,7 @@ import (
 
 type Msg struct {
 	Value int
-	Done  bool
+	Done bool
 }
 
 func node(id int, in <-chan Msg, out chan<- Msg, leader *int, wg *sync.WaitGroup) {

@@ -5,12 +5,12 @@ import (
 )
 
 type GraphNode struct {
-	id        int
+	id int
 	neighbors []int
 }
 
 type GraphMsg struct {
-	id    int
+	id int
 	round int
 }
 
