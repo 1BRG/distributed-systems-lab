@@ -59,13 +59,13 @@ func majorityDecision(lider int, nodes []Node, channels []chan Message) {
 		if nodes[i].isByzantine {
 			go func() {
 				for j := 0; j < n; j++ {
-					channels[j] <- Message{SenderID: i, Round: 1, Value: rand.Intn(2)} // trimite o valoare aleatoare (0 sau 1)\
+					channels[j] <- Message{SenderID: i, Round: 1, Value: rand.Intn(2)}
 				}
 			}()
 		} else {
 			go func() {
 				for j := 0; j < n; j++ {
-					channels[j] <- Message{SenderID: i, Round: 1, Value: nodes[i].x} // trimite o valoare aleatoare (0 sau 1)\
+					channels[j] <- Message{SenderID: i, Round: 1, Value: nodes[i].x}
 				}
 			}()
 		}
